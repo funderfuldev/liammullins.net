@@ -1,3 +1,14 @@
+@font-face {
+    font-family: 'ArialBlackCustom';
+    src: url('fonts/Arial-Black.woff2') format('woff2'),
+        url('fonts/Arial-Black.woff') format('woff');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+
 .rotation
 {
   position: absolute;
@@ -16,7 +27,7 @@
   margin: 0;
   width: max-content;
   font-size: 14vw;
-  font-family: 'Helvetica';
+  font-family: 'ArialBlackCustom';
   font-weight: 900;
   letter-spacing: -0.105em;
   text-align: left;

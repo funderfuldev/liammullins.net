@@ -39,7 +39,10 @@ export default function Footer() {
           animate={{scale: 1, rotateZ: 0}}
           href='https://react.dev'>React.</motion.a>
           </p>
-          <p>No vibe-coding was used whatsoever. Check out the source code here.</p>
+          <p>No vibe-coding was used whatsoever. Check out the source code <motion.a 
+          whileHover={{scale: 1.05, y: -2}}
+          animate={{scale: 1, rotateZ: 0}}
+          href='https://github.com/funderfuldev/liammullins.net'>here</motion.a>.</p>
           <p>&copy; Liam Mullins 2026-present. All rights reserved.</p>
           
         </div>
