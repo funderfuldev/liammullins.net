@@ -2,6 +2,8 @@ import './PagesMobile.css'
 import { contactContent } from './content/contactContent';
 import {motion} from 'motion/react'
 
+import pdf from '../assets/Liam_Mullins_Resume.pdf';
+
 export default function ContactMobile() {
 
     return (
@@ -49,7 +51,7 @@ export default function ContactMobile() {
                     <p className='pageHeaderSubtext'>the one-pager</p>
                 </div>
                 <div style={{height: '10vw'}}></div>
-                <a href='https://www.google.com' target='_blank' rel='noopener noreferrer'>
+                <a href={pdf} target='_blank' rel='noopener noreferrer'>
                 <motion.button 
                 whileHover={{scaleX: 1.01, scaleY: 0.99, backgroundColor: '(0.1,0.1,0.1)'}}
                 whileTap={{ scaleX: 1.1, scaleY: 0.9, transition: { type: 'spring', stiffness: 1000, damping: 35, mass: 2 } }}
