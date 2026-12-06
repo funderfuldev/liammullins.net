@@ -12,6 +12,23 @@ const RANDOMTEXTCHOICES = [
 
 const randomTextChoiceForSession = RANDOMTEXTCHOICES[Math.floor(Math.random() * RANDOMTEXTCHOICES.length)];
 
+const DEFAULT_DOT_COLOR =  "#c7c7c7";
+const DOT_COLORS = [
+    DEFAULT_DOT_COLOR,
+    "#7dd3d0",
+    "#e48500",
+    "#41d55e",
+    "#1279df",
+    "#fc9cd9",
+];
+
+let dotColorIndex = 0;
+
+function cycleDotColor() {
+    dotColorIndex = (dotColorIndex + 1) % DOT_COLORS.length;
+    document.documentElement.style.setProperty('--dot-default-color', DOT_COLORS[dotColorIndex]);
+}
+
 export default function Title() {
 
     const randomTextChoice = randomTextChoiceForSession;
@@ -36,6 +53,7 @@ export default function Title() {
             <span className='nameText'>liammullins</span>
 
             <motion.span 
+            onClick={cycleDotColor}
             whileHover={{scale: 2, rotateZ: -4, transition: {type: "spring", duration: 0.2}}}
             whileTap={{scale: 1.8, rotateZ: 0, transition: {type: "spring", duration: 0.2}}}
             className='dot'>
